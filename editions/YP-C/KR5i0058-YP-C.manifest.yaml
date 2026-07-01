@@ -1,0 +1,37 @@
+canonical_identifier: bkk:krp/KR5i0058/YP-C/v1
+canonical_location: https://kanripo.org/bkk/KR5i0058/YP-C/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 金丹四百字
+  date: '2015-08-29 17:54:02.066391'
+  source:
+    repository: kanripo
+    path: KR5i0058
+  image_base_urls:
+    CK-KZ: http://img.kanripo.org/daoist/dzjy/CK-KZ/
+    YP-C: http://img.kanripo.org/daoist/dzjy/JY-C/
+  edition:
+    short: YP-C
+    label: 【原版道藏輯要】
+entity_encoding:
+  identifier: bkk:encoding/kanripo-pua-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+assets:
+  parts:
+  - {seq: 1, filename: KR5i0058_001-YP-C.yaml, hash: 'sha256:cc9cc3738d14dd42eacd7aa1d441c3559c59e22f5c3607a8f09a6025f2ee5612'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR5i0058_001-YP-C.markers.yaml, hash: 'sha256:8d87b2b29638ea7421e75d6b5b1d5b3cde732cb3481f6b72bccad7e57e1741c2'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: YP-C_KR5i0058_15kuiji-02-0137a
+    span:
+    - body
+    - 0
+    - 3259
+  label: juan 001
+  type: section
+  level: 1
+hash: sha256:89bb4aa548d7f020ad703cd9dbdd712e8ed11d53fb8c915280a0f4a17338c14f

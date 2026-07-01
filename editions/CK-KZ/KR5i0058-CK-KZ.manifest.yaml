@@ -1,0 +1,37 @@
+canonical_identifier: bkk:krp/KR5i0058/CK-KZ/v1
+canonical_location: https://kanripo.org/bkk/KR5i0058/CK-KZ/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 金丹四百字
+  date: '2015-08-29 17:54:02.066391'
+  source:
+    repository: kanripo
+    path: KR5i0058
+  image_base_urls:
+    CK-KZ: http://img.kanripo.org/daoist/dzjy/CK-KZ/
+    YP-C: http://img.kanripo.org/daoist/dzjy/JY-C/
+  edition:
+    short: CK-KZ
+    label: 【重刊道藏輯要】
+entity_encoding:
+  identifier: bkk:encoding/kanripo-pua-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+assets:
+  parts:
+  - {seq: 1, filename: KR5i0058_001-CK-KZ.yaml, hash: 'sha256:a98762fb31355f37ca78f50203a15a1401e6137e9d43a4519ca50c9566d269c9'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR5i0058_001-CK-KZ.markers.yaml, hash: 'sha256:3276542d2493b02c9b50080b4b3ff6927077aed8b39f8b1331597d5813771c92'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: CK-KZ_KR5i0058_01p050a
+    span:
+    - body
+    - 0
+    - 3698
+  label: juan 001
+  type: section
+  level: 1
+hash: sha256:6d77a803c6c5753ffa52166e02f17e3bf9cfd95d0eb5ceb43f053025174acf81

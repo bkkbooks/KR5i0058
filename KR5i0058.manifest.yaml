@@ -1,0 +1,50 @@
+canonical_identifier: bkk:krp/KR5i0058/v1
+canonical_location: https://kanripo.org/bkk/KR5i0058/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 金丹四百字
+  identifiers:
+    alt_id:
+    - JY178
+  date: '2015-08-29 17:54:02.066391'
+  source:
+    repository: kanripo
+    path: KR5i0058
+  image_base_urls:
+    CK-KZ: http://img.kanripo.org/daoist/dzjy/CK-KZ/
+    YP-C: http://img.kanripo.org/daoist/dzjy/JY-C/
+  base_edition: CK-KZ
+  edition:
+    short: bkk
+entity_encoding:
+  identifier: bkk:encoding/kanripo-pua-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+editions:
+- short: CK-KZ
+  label: 【重刊道藏輯要】
+- short: CK-KZ-jye
+- short: YP-C
+  label: 【原版道藏輯要】
+- short: KR5i0058
+assets:
+  parts:
+  - {seq: 1, filename: KR5i0058_001.yaml, hash: 'sha256:fd6034d626387b1f0cb69030901f5c832d8d24e487d9fe30a365eb8449b84af6'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR5i0058_001.markers.yaml, hash: 'sha256:ce0f9d043f4671ef387cf275f7e4f7119156ebde0e535b4e0a2bf38c055b146a'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: CK-KZ_KR5i0058_01p050a
+    span:
+    - body
+    - 0
+    - 3698
+  label: juan 001
+  type: section
+  level: 1
+hash: sha256:bef8ea9d98ab9ad6e93fa319a29bd150b1487b7eb979320522eb4b7700dcf80b
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
